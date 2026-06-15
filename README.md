@@ -3,6 +3,10 @@ Project Overview
 This project performs Exploratory Data Analysis (EDA) and Machine Learning modeling on the Los Angeles Crime Dataset. The goal is to analyze crime patterns, trends, and build predictive models to classify or understand 
 crime behavior.
 
+Dataset
+
+As dataset size is around 255MB where we cannot upload the file more than 25MB because of this limitation, uploaded the dataset in the google drive and here is the link to view the dataset - https://drive.google.com/file/d/1evoroCFr0pl0SmGFnSMMldIzQTBGUzrs/view?usp=drive_link
+
 Dataset Description
 
 The dataset contains records of crime incidents reported in Los Angeles, including:
