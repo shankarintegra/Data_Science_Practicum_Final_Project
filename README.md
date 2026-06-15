@@ -58,21 +58,20 @@ Time-series plots for crime trends
 
 The following models were applied:
 
-Logistic Regression
-Random Forest Classifier
-Decision Tree Classifier
-K-Nearest Neighbors (KNN)
+Logistic Regression, 
+Random Forest Classifier, 
+Decision Tree Classifier and 
 Gaussian Naive Bayes
 
 ### Model Evaluation
 
 Evaluation techniques:
 
-Train-test split (80/20)
-10-fold Cross Validation
+Train-test split (80/20), 
+10-fold Cross Validation and 
 Accuracy Score
 
-Classification Report
+### Classification Report
 
 Example:
 
