@@ -96,8 +96,7 @@ Model convergence warnings (Logistic Regression) and
 Feature scaling requirement for some models
 
 ## Technologies Used
-Python,  
-Pandas, 
+Python, Pandas, 
 NumPy, 
 Matplotlib / Seaborn, 
 Scikit-learn and 
